@@ -1,5 +1,6 @@
 import Input from "../components/Input";
 import { useState } from "react"
+import { Link } from "react-router";
 
 const Register = () => {
     const [name, setName] = useState("");
@@ -17,7 +18,8 @@ const Register = () => {
     return (
         <form className="flex h-screen justify-center bg-[#161410] items-center" onSubmit={handleSubmit}>
             <div className="w-[200px] bg-black flex justify-center flex-col items-center gap-2">
-                <img src="./logo.png" alt="" className="mb-4" />
+                <Link to="/"><img src="./logo.png" alt="" className="mb-4" /></Link>
+
                 <Input placeholder="Nome" onChange={(e) => setName(e.target.value)} />
                 <Input placeholder="Email" type="email" onChange={(e) => setEmail(e.target.value)} />
                 <Input placeholder="Senha" type="password" onChange={(e) => setPassword(e.target.value)} />
